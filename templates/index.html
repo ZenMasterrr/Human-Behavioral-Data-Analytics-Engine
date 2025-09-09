@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bilingual Voice Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bilingual Voice Chatbot with Automation</h1>
+        <p>Commands: "open youtube", "search youtube for <query>", "activate whatsapp", "deactivate whatsapp", or ask anything in English/Hindi.</p>
+        <div id="chat-box"></div>
+        <input type="text" id="user-input" placeholder="Type or speak (English/Hindi)...">
+        <button onclick="sendText()">Send</button>
+        <button onclick="startRecording()">Record</button>
+        <button onclick="stopRecording()">Stop</button>
+        <div id="history"></div>
+    </div>
+    <audio id="audio-player" autoplay></audio>
+    <script src="/static/script.js"></script>
+</body>
+</html>

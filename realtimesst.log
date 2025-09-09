@@ -1,0 +1,20 @@
+RealTimeSTT: root - ERROR - Unhandled exeption in _recording_worker: 
+RealTimeSTT: root - ERROR - Unhandled exeption in _recording_worker: 
+RealTimeSTT: root - WARNING - Audio queue size exceeds latency limit. Current size: 44. Discarding old audio chunks.
+RealTimeSTT: accelerate.big_modeling - WARNING - Some parameters are on the meta device device because they were offloaded to the cpu and disk.
+RealTimeSTT: werkzeug - INFO -  * Restarting with stat
+RealTimeSTT: root - WARNING - Audio queue size exceeds latency limit. Current size: 42. Discarding old audio chunks.
+RealTimeSTT: accelerate.big_modeling - WARNING - Some parameters are on the meta device device because they were offloaded to the cpu and disk.
+RealTimeSTT: werkzeug - WARNING -  * Debugger is active!
+RealTimeSTT: werkzeug - INFO -  * Debugger PIN: 265-756-016
+RealTimeSTT: werkzeug - WARNING -  * Running on all addresses.
+   WARNING: This is a development server. Do not use it in a production deployment.
+RealTimeSTT: werkzeug - INFO -  * Running on http://10.157.22.220:5000/ (Press CTRL+C to quit)
+RealTimeSTT: werkzeug - INFO -  * Detected change in 'C:\\Users\\91830\\Desktop\\study\\THEEND3\\app.py', reloading
+RealTimeSTT: root - ERROR - Unhandled exeption in _recording_worker: 
+RealTimeSTT: werkzeug - INFO -  * Restarting with stat
+RealTimeSTT: root - WARNING - Audio queue size exceeds latency limit. Current size: 205. Discarding old audio chunks.
+RealTimeSTT: root - ERROR - Unhandled exeption in _recording_worker: 
+RealTimeSTT: werkzeug - INFO -  * Restarting with stat
+RealTimeSTT: root - WARNING - Audio queue size exceeds latency limit. Current size: 297. Discarding old audio chunks.
+RealTimeSTT: root - ERROR - Unhandled exeption in _recording_worker: 

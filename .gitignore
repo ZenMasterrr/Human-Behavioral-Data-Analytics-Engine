@@ -1,0 +1,11 @@
+chatbot_env/
+venv/
+.env
+
+# Ignore compiled files
+__pycache__/
+*.pyc
+
+credentials.json
+token.json
+token.json
